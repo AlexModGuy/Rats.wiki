@@ -3,22 +3,34 @@ To add rats to your workspace environment (in order to create an addon), add the
 `
 ...
 repositories{
+
     //Other mavens above or below
+
     maven {
+
         name = "CurseMaven"
+
         url = "https://www.cursemaven.com"
+
     }
+
 }
 ...
 `
 
 `
 ...
+
 dependencies {
+
     // your minecraft version here
+
     compile 'citadel:citadel:CITADEL_VERSION:deobf'
+
     implementation fg.deobf("curse.maven:rats:RATS_FILE")
+
 }
+
 ...
 `
 
@@ -26,11 +38,17 @@ Where `CITADEL_VERSION` is the version of citadel required by Rats, and `RATS_FI
 
 `
 ...
+
 dependencies {
+
     // your minecraft version here
+
     compile 'citadel:citadel:1.4.0:deobf'
+
     implementation fg.deobf("curse.maven:rats:3072704")
+
 }
+
 ...
 `
 
