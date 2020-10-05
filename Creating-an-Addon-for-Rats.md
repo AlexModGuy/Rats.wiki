@@ -1,6 +1,7 @@
 To add rats to your workspace environment (in order to create an addon), add the following to your `build.gradle`:
 
 `
+
 ...
 repositories{
 
@@ -16,9 +17,11 @@ repositories{
 
 }
 ...
+
 `
 
 `
+
 ...
 
 dependencies {
@@ -32,11 +35,13 @@ dependencies {
 }
 
 ...
+
 `
 
 Where `CITADEL_VERSION` is the version of citadel required by Rats, and `RATS_FILE` is the file ID for the rats jar you want (this can be gotten from the curseforge URL, for https://www.curseforge.com/minecraft/mc-mods/rats/files/3072704 this would be 3072704). So for example,
 
 `
+
 ...
 
 dependencies {
@@ -50,6 +55,7 @@ dependencies {
 }
 
 ...
+
 `
 
 Rebuild your environment and rats should work!
