@@ -1,4 +1,4 @@
-To add rats to your workspace environment (in order to create an addon), add the following to your `build.gradle`:
+To add rats to your workspace environment (in order to create an addon for 7.0.0+), add the following to your `build.gradle`:
 
 ```java
 ...
@@ -34,4 +34,4 @@ dependencies {
 ...
 ```
 
-Rebuild your environment and rats should work!
+Rebuild your environment and rats should work! Check out `com.github.alexthe666.rats.api` package to view some events that apply to rats, and `ItemRatUpgrade` should be somewhat self explanatory for how to add functional rat upgrades.
